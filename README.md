@@ -5,7 +5,7 @@
 </h2>
 
 <p align="center">
-    <b>I'm Shivang, a Full Stack Developer who likes to dabble around with Data Science sometimes.</b>
+    <b>I'm Shivang, a Data Engineer who loves to tinker around with AI and Data Science as well!</b>
 </p>
 
 <p align="center">
